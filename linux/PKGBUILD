@@ -2,14 +2,13 @@
 # Maintainer: Joaquín I. Aramendía (samsagax) <samsagaxg@gmail.com>
 # Modified by SkorionOS team
 
-# Pin the merged OneXPlayer 3 fan quirk by immutable source commit and checksum.
-# Keep pkgver; increment only pkgrel for this downstream rebuild.
+# Pin the rebased Skorion patch stack on OGC v7.3.6-ogc4 by commit and checksum.
 
 pkgbase=linux-skchos
-pkgver=7.3.4.sk1
-_pkgver=7.3.4-sk1
-_srccommit=15c27d64565a3c0ba271b405197960bf10dd89f5
-pkgrel=2
+pkgver=7.3.6.sk1
+_pkgver=7.3.6-sk1
+_srccommit=2fb078e365ad01a0b912b9369be8508935c130ef
+pkgrel=1
 pkgdesc='Linux SkorionOS'
 # _srctag=v$(echo $pkgver | sed -E 's#.sk.#-sk-#')
 _srctag=v${pkgver%.*}-${pkgver##*.}
@@ -41,7 +40,7 @@ options=('!strip')
 _srcname=linux-$_srccommit
 # _srcname=patchwork-$_pkgver
 source=(
-  # Kernel: reviewed skos-ogc-7.2 = OGC/v7.3.4-ogc3 + preserved Skorion deltas.
+  # Kernel: OGC/v7.3.6-ogc4 + preserved Skorion deltas (see PATCHES.md).
   "https://github.com/SkorionOS/linux/archive/$_srccommit.tar.gz"
   config  # the main kernel config file
   # config-bazzite dropped: Bazzite-6.17 leftover; useful bits moved to config-sk
@@ -93,7 +92,7 @@ validpgpkeys=(
   C7E7849466FE2358343588377258734B41C31549  # David Runge <dvzrv@archlinux.org>
 )
 
-sha256sums=('7361b4d24e6feaf726c5ae393f61d45978259ae4ac918db4b02623cc492a3df4'
+sha256sums=('af79f248f61d5174233c0b500d41594f8156035168f68c590f4b75ed01a357f6'
             '16850f73f6f082751612db08fc95f3cd06754f34968e8c4a5dba824ac4970779'
             '56540895e8ec67b3c819fdbb424958b89586060553d150b3c27984097b1ca61d'
             'f6236172b5a21a74e4ce248a3f7823c3e68a594b8be8a91d333e814b0ba53fdf'

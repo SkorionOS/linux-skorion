@@ -1,3 +1,24 @@
+# OGC 7.3.6 update (2026-12-04)
+
+Base: OGC release `v7.3.6-ogc4`,
+`619793996114551ae4aff891c3a6ac5dc806aa66`.
+Package source: `2fb078e365ad01a0b912b9369be8508935c130ef`, the rebased stack itself.
+The existing source branch retains the prior published source in its ancestry.
+
+- Replayed 60 downstream commits; the OXP3 fan quirk is identical upstream
+  (`545da2c82`), so its old duplicate `cb33e646a` is not replayed.
+- Realtek keeps the upstream Minisforum V3 SE fixup and the downstream
+  AYANEO/AYN match. DRM keeps upstream passive VRR alongside Skorion's
+  separate LOW_LATENCY_FLIP property and AMD flip targeting.
+- All 21 packaging patches apply with zero fuzz, including the 15 OXP3
+  controller patches and both pinned CJK fonts. The existing MS-1T41
+  initialization patch is distinct from upstream's device-specific BE200
+  D3cold workaround; the Skorion Gen1/Gen2 5 W floor is retained.
+- Unchanged base config, hardware fragment and ATX build workflow. The
+  release uses only the normal `v7.3.6-sk1-1` package tag. No image changes.
+
+---
+
 # OGC 7.3.4 update (2026-11-13)
 
 Base: OGC release `v7.3.4-ogc3`, commit
