@@ -41,7 +41,7 @@ _srcname=linux-$_srccommit
 # _srcname=patchwork-$_pkgver
 source=(
   # Kernel: OGC/v7.3.8-ogc4 + preserved Skorion deltas (see PATCHES.md).
-  "https://github.com/SkorionOS/linux/archive/$_srccommit.tar.gz"
+  "https://github.com/SkorionOS/linux/releases/download/v${_pkgver}/linux-$_srccommit.tar.gz"
   config  # the main kernel config file
   # config-bazzite dropped: Bazzite-6.17 leftover; useful bits moved to config-sk
   config-sk
