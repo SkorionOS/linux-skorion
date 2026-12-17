@@ -1,3 +1,17 @@
+# OGC 7.3.8 update (2026-12-17)
+
+Base: OGC release `v7.3.8-ogc4`, `5b69c3c42c6cecc17333bb0dba31415a24838c3b`.
+Package source: `95c37e179db2f285accc7a6d8ab79df96da3d3f6`, the rebased stack itself.
+The existing source branch retains the prior published source in its ancestry.
+
+- Replayed all 60 Skorion source patches.
+- All 21 packaging patches apply with zero fuzz. The CJK 32x32 font uses
+  the direct raw URL for the same pinned content and checksum.
+- The base config, hardware fragment and ATX workflow are unchanged.
+  This update does not change any system image.
+
+---
+
 # OGC 7.3.6 update (2026-12-04)
 
 Base: OGC release `v7.3.6-ogc4`,

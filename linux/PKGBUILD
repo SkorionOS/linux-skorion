@@ -2,12 +2,12 @@
 # Maintainer: Joaquín I. Aramendía (samsagax) <samsagaxg@gmail.com>
 # Modified by SkorionOS team
 
-# Pin the rebased Skorion patch stack on OGC v7.3.6-ogc4 by commit and checksum.
+# Pin the rebased Skorion patch stack on OGC v7.3.8-ogc4 by commit and checksum.
 
 pkgbase=linux-skchos
-pkgver=7.3.6.sk1
-_pkgver=7.3.6-sk1
-_srccommit=2fb078e365ad01a0b912b9369be8508935c130ef
+pkgver=7.3.8.sk1
+_pkgver=7.3.8-sk1
+_srccommit=95c37e179db2f285accc7a6d8ab79df96da3d3f6
 pkgrel=1
 pkgdesc='Linux SkorionOS'
 # _srctag=v$(echo $pkgver | sed -E 's#.sk.#-sk-#')
@@ -40,7 +40,7 @@ options=('!strip')
 _srcname=linux-$_srccommit
 # _srcname=patchwork-$_pkgver
 source=(
-  # Kernel: OGC/v7.3.6-ogc4 + preserved Skorion deltas (see PATCHES.md).
+  # Kernel: OGC/v7.3.8-ogc4 + preserved Skorion deltas (see PATCHES.md).
   "https://github.com/SkorionOS/linux/archive/$_srccommit.tar.gz"
   config  # the main kernel config file
   # config-bazzite dropped: Bazzite-6.17 leftover; useful bits moved to config-sk
@@ -51,7 +51,7 @@ source=(
   # gentoo-zh: 7.3.4 code with separately pinned 16x16 and 32x32 fonts.
   0001-cjktty-7.3.4.patch
   "0002-cjktty-16.patch::https://raw.githubusercontent.com/gentoo-zh/cjktty-patches/28d4470b38d3fd774dc33e38552d25c3407dd0b5/cjktty-font-unifont-15.1.04.patch"
-  "0002-cjktty-32.patch::https://github.com/gentoo-zh/cjktty-patches/raw/52992b2fea75236df14d846dd21a2c581ea9d007/cjktty-add-cjk32x32-font-data.patch"
+  "0002-cjktty-32.patch::https://raw.githubusercontent.com/gentoo-zh/cjktty-patches/52992b2fea75236df14d846dd21a2c581ea9d007/cjktty-add-cjk32x32-font-data.patch"
 
   0009-Input-Don-t-program-hw-debounce-for-soc_button_array.patch
   0010-Input-Don-t-send-fake-button-presses-to-wake-system.patch
@@ -92,7 +92,7 @@ validpgpkeys=(
   C7E7849466FE2358343588377258734B41C31549  # David Runge <dvzrv@archlinux.org>
 )
 
-sha256sums=('af79f248f61d5174233c0b500d41594f8156035168f68c590f4b75ed01a357f6'
+sha256sums=('498f735694732411b23e825f400f3ebacaa4a051827849d458e6bef539529cd8'
             '16850f73f6f082751612db08fc95f3cd06754f34968e8c4a5dba824ac4970779'
             '56540895e8ec67b3c819fdbb424958b89586060553d150b3c27984097b1ca61d'
             'f6236172b5a21a74e4ce248a3f7823c3e68a594b8be8a91d333e814b0ba53fdf'
