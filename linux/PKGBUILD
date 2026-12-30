@@ -58,6 +58,9 @@ source=(
 
   0012-PCI-PM-Add-MSI-MS-1T41-DMI-quirk-to-skip-forced-D0-i.patch
 
+  # Linux 7.4 upstream ACP 7.0 DMI override for MSI Claw A8 BZ2EM.
+  0013-ASoC-amd-acp-config-Add-DMI-override-for-MSI-Claw-A8-BZ2EM.patch
+
   # Isolated OXP3 PR 13 series, with original authors/trailers retained.
   # See OXP3-BACKPORT.md; keep existing workqueue and ring LED ABI.
   0101-hid-hid-oxp-fix-default-m1-and-m2-key-mappings.patch
@@ -103,6 +106,7 @@ sha256sums=('498f735694732411b23e825f400f3ebacaa4a051827849d458e6bef539529cd8'
             '9cb13c1040b149bd378a75fac3834e3802361816b5f8e51800358c440210b0e4'
             'fcd9c94156a3d99c0b2eab05f9edf12fe07a8cd826df1bf64347b4874f864684'
             'c63c3c7eaf017f5461ff6e034788c27307c6201438ca9799eff2586be240982e'
+            'b6a3f217f6ff5c16b026af67c26ab415512b160a5d6e0534f1776bf0c399cc3d'
             '795c854f5369dc300ee577a1de4b5576cd22be441ce0e79d18c476ae8e747b0e'
             '1132fb68540a8dcf8a95b4ee02957ee612fd73ac025aedbb6cfd6dcae3e6de68'
             '99f377fd4b2d9430527e7d36bfca37c86a15995b5b64273e8bcc73f9b43dd958'

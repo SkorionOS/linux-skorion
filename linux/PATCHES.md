@@ -1,3 +1,16 @@
+# MSI Claw A8 microphone backport (2026-12-30)
+
+- Linux 7.4 commit `06782353e43de6d9e1d1157dfc3069401e0cde35` is backported as a packaging patch to the unchanged 7.3.8 SKOS source archive.
+- Preserve the existing ASUS RC74XA and other ACP 7.0 DMI entries. The new
+  Micro-Star board vendor and Claw A8 BZ2EM product match forces the missing
+  ACPI configuration flag to zero. No other devices, ACPI policies, or kernel
+  config settings are changed.
+- Drop this patch when rebasing onto a source containing the upstream fix.
+  A successful patch application or compile is not proof of microphone recording;
+  verify ALSA capture, PipeWire, and suspend/resume on the affected device.
+
+---
+
 # OGC 7.3.8 update (2026-12-17)
 
 Base: OGC release `v7.3.8-ogc4`, `5b69c3c42c6cecc17333bb0dba31415a24838c3b`.

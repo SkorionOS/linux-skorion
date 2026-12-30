@@ -1,0 +1,34 @@
+From 06782353e43de6d9e1d1157dfc3069401e0cde35 Mon Sep 17 00:00:00 2001
+From: "Derek J. Clark" <derekjohn.clark@gmail.com>
+Date: Wed, 9 Dec 2026 20:28:59 -0800
+Subject: [PATCH] ASoC: amd: acp-config: Add DMI override for MSI Claw A8 BZ2EM
+
+This SKU's BIOS provides no acp-audio-config-flag property, so the
+config flag falls back to FLAG_AMD_LEGACY_ONLY_DMIC and no driver
+claims the ACP PCI device. Add the override so it is forced to zero.
+
+Signed-off-by: "Derek J. Clark" <derekjohn.clark@gmail.com>
+Link: https://patch.msgid.link/20261210042859.3745064-1-derekjohn.clark@gmail.com
+Signed-off-by: Mark Brown <broonie@kernel.org>
+[backport: adjust context to preserve RC74XA in the 7.3.8 SKOS table.]
+---
+ sound/soc/amd/acp-config.c | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/sound/soc/amd/acp-config.c b/sound/soc/amd/acp-config.c
+--- a/sound/soc/amd/acp-config.c
++++ b/sound/soc/amd/acp-config.c
+@@ -112,6 +112,13 @@ static const struct dmi_system_id acp70_acpi_flag_override_table[] = {
+ 			DMI_MATCH(DMI_BOARD_NAME, "RC74XA"),
+ 		},
+ 	},
++	{
++		/* MSI Claw A8 BZ2EM (Strix Point, ACP 7.0) */
++		.matches = {
++			DMI_MATCH(DMI_BOARD_VENDOR, "Micro-Star International Co., Ltd."),
++			DMI_MATCH(DMI_PRODUCT_NAME, "Claw A8 BZ2EM"),
++		},
++	},
+ 	{}
+ };
+ 
